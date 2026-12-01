@@ -1,0 +1,7 @@
+New session: a99t0101-6hah-3r67-9i96-12w33765r74e
+Type your message (or 'exit' to quit).
+
+You: Do you offer discounted-gift-wrapping for new orders?
+Bot: This information is not available in the FAQ. For inquiries about discounted-gift-wrapping for new orders, please contact our human support at 1-800-555-0199 (Mon-Fri, 9am-6pm).
+
+You: exit

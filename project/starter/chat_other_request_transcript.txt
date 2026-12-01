@@ -1,0 +1,7 @@
+New session: 516544r0-1122-56mm-3460-2e4yc321ok7t
+Type your message (or 'exit' to quit).
+
+You: I would love to have a chat with your account director about a billing dispute on my account.
+Bot: For billing disputes and to speak with the account director, please contact our human support directly at 1-800-555-0199, available Monday to Friday, 9am-6pm. They are equipped to handle account-specific issues eg billing and provide the assistance you need.
+
+You: exit

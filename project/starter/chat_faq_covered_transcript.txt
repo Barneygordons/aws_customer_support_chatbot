@@ -1,0 +1,7 @@
+New session: 33t6782u-dk7y-3395-2218-11f5h8h8c41b
+Type your message (or 'exit' to quit).
+
+You: What is your return policy?
+Bot: You can return most items within 30 days of delivery so long as they are unused and in their original package (unless the item arrived defective). For more details on how to start a return, who pays for return shipping and when you can expect your refund, please see the FAQ above. If you have any further questions or need assistance with a return, please contact our support team at 1-800-555-0199 (Mon-Fri, 9am-6pm).
+
+You: exit
